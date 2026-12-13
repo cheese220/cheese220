@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">cheese220 GitHub profile header</title>
+  <desc id="desc">A warm mint and chocolate banner with the statement: turn complex ideas into clear, usable knowledge.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDF2E4"/>
+      <stop offset="0.58" stop-color="#F6F7E9"/>
+      <stop offset="1" stop-color="#E7EFD9"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFBEF"/>
+      <stop offset="1" stop-color="#F7F0DF"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#49372F" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="32" fill="url(#background)"/>
+  <circle cx="104" cy="-48" r="210" fill="#FFFFFF" opacity="0.34"/>
+  <circle cx="1130" cy="356" r="238" fill="#B9DDC5" opacity="0.42"/>
+  <circle cx="1090" cy="34" r="126" fill="#86B89A" opacity="0.16"/>
+
+  <rect x="38" y="34" width="1124" height="252" rx="30" fill="url(#card)" fill-opacity="0.94" stroke="#49372F" stroke-width="2"/>
+  <rect x="52" y="48" width="1096" height="224" rx="23" fill="none" stroke="#86B89A" stroke-opacity="0.48"/>
+
+  <text x="88" y="92" fill="#4C7F66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="3">CHEESE220 / GITHUB PROFILE</text>
+  <text x="88" y="164" fill="#49372F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="43" font-weight="700" letter-spacing="-1">TURN COMPLEX IDEAS INTO</text>
+  <text x="88" y="218" fill="#49372F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="43" font-weight="700" letter-spacing="-1">CLEAR, USABLE KNOWLEDGE.</text>
+  <text x="90" y="258" fill="#6E574C" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" letter-spacing="1.8">CODEX SKILLS · KNOWLEDGE TOOLS · C++ / ALGORITHMS</text>
+
+  <g filter="url(#shadow)">
+    <rect x="830" y="84" width="226" height="150" rx="18" fill="#D8EEDD" stroke="#86B89A" stroke-opacity="0.65" transform="rotate(-5 943 159)"/>
+    <rect x="870" y="74" width="226" height="150" rx="18" fill="#FFFBEF" stroke="#49372F" stroke-width="1.5"/>
+  </g>
+
+  <rect x="894" y="98" width="92" height="23" rx="11.5" fill="#49372F"/>
+  <text x="940" y="114" text-anchor="middle" fill="#FFFBEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">01 / DISTILL</text>
+  <text x="894" y="154" fill="#49372F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">One card.</text>
+  <text x="894" y="181" fill="#4C7F66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">One idea.</text>
+  <line x1="894" y1="197" x2="1068" y2="197" stroke="#B9DDC5" stroke-width="1.5"/>
+  <circle cx="899" cy="211" r="3" fill="#86B89A"/>
+  <line x1="910" y1="211" x2="1034" y2="211" stroke="#B9DDC5" stroke-width="4" stroke-linecap="round"/>
+
+  <g fill="#86B89A">
+    <path d="M786 72 L790 84 L802 88 L790 92 L786 104 L782 92 L770 88 L782 84 Z"/>
+    <path d="M1118 238 L1121 246 L1129 249 L1121 252 L1118 260 L1115 252 L1107 249 L1115 246 Z" opacity="0.8"/>
+  </g>
+
+  <text x="1092" y="266" text-anchor="end" fill="#6E574C" fill-opacity="0.7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" letter-spacing="1.6">EST. 2026</text>
+</svg>
